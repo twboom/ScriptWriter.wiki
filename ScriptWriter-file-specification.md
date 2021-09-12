@@ -1,0 +1,1 @@
+ScriptWriter files (or SW files) are the way that the program saves the data to a file.
